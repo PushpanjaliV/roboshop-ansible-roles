@@ -9,5 +9,6 @@
   tags:
   - deployment
   ansible.builtin.file:
-    path: "/app/*"
+    path: "{{ item.path }}"         #deletes all files from /app directory
     state: absent
+  loop: "{{ app_contents.files }}"
