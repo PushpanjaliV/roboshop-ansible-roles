@@ -1,3 +1,4 @@
+#there is no common tasks that needs to be run in redis, so just tasks are kept here
 - name: install remi release
   ansible.builtin.dnf: # check pacakge will work not
     name: https://rpms.remirepo.net/enterprise/remi-release-8.rpm
