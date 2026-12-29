@@ -1,5 +1,8 @@
 #ansible-playbook -i inventory.ini -e component=catalogue main.yaml
 - name: "install {{component}}"
   hosts: "{{component}}"
+  vars_files:
+  - variables.yaml
+  become: yes
   roles:
   - "{{component}}"
